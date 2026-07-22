@@ -32,6 +32,8 @@ Acesse o google [google](https://www.google.com.br)
 
 ![casa](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS93I_aWO3kzQFfIH_7crPWFtQ9BkwUJQjYGfHiNyBiwD1yp9RAB6Xe7bs&s=10)
 
+![yamal](yamal.png)
+
 Exemplo de techo de código:
 ```javascript
 function boasVindas(nome) {
